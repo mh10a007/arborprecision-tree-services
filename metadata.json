@@ -1,0 +1,5 @@
+{
+  "name": "ArborPrecision Tree Services",
+  "description": "High-performance tree removal and emergency storm response with modern arboreal precision.",
+  "requestFramePermissions": ["geolocation"]
+}
